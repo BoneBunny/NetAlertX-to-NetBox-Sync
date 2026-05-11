@@ -1,0 +1,20 @@
+{
+    "netalertx": {
+        "host": "netalertx.example.com",
+        "port": "20212",
+        "api_token": "*****",
+        "use_ssl": false,
+        "ssl_verify": false
+    },
+    "netbox": {
+        "url": "https://netbox.example.com",
+        "api_token": "nbt_*****",
+        "ssl_verify": false
+    },
+    "sync": {
+        "site_name": "Homelab",
+        "subnet_prefix": "24",
+        "start_ip": "192.168.178.100",
+        "end_ip": "192.168.178.199"
+    }
+}
